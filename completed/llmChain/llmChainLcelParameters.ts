@@ -29,6 +29,7 @@ async function personalisedPitch(
   console.log("Formatted Prompt: ", formattedPrompt);
 
   const llm = new ChatOpenAI({
+    model: "gpt-5.4-mini",
     temperature: 1,
     topP: 1,
   });

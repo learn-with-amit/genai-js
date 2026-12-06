@@ -36,7 +36,7 @@ async function personalisedPitch(
 //     // temperature: 1,
 //     // topP: 1,
 //     maxTokens: 150,
-//     model: "gpt-3.5-turbo",
+//     model: "gpt-5.4-mini",
 //   });
 
   // Google Gemini LLM
@@ -54,7 +54,7 @@ async function personalisedPitch(
   // Anthropic Claude LLM
   // const llm = new claude.ChatAnthropic({
   //   maxTokens: 150,
-  //   model: "claude-3-5-sonnet-20240620",
+  //   model: "claude-sonnet-5-5",
   //   temperature: 0.7,
   // });
 

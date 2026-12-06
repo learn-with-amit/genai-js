@@ -4,7 +4,7 @@ import {ChatGoogleGenerativeAI} from "@langchain/google-genai";
 
 dotenv.config();
 
-// const llm = new ChatOpenAI();
+// const llm = new ChatOpenAI({ model: "gpt-5.4-mini" });
 
 // For Google Gemini model, uncomment the following statement and comment the openAI statement above
 // Please ensure GOOGLE_API_KEY env variable is set in .env file

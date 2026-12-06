@@ -28,7 +28,9 @@ async function personalisedPitch(
 
   console.log("Formatted Prompt: ", formattedPrompt);
 
-  const llm = new ChatOpenAI();
+  const llm = new ChatOpenAI({
+    model: "gpt-5.4-mini"
+  });
 
   const outputParser = new StringOutputParser();
 

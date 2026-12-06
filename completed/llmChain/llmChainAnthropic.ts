@@ -35,13 +35,13 @@ async function personalisedPitch(
   //   // temperature: 1,
   //   // topP: 1,
   //   maxTokens: 150,
-  //   model: "gpt-3.5-turbo",
+  //   model: "gpt-5.4-mini",
   // });
 
   // Anthropic Claude LLM
   const llm = new claude.ChatAnthropic({
     maxTokens: 150,
-    model: "claude-sonnet-4-5-20250929",
+    model: "claude-sonnet-5-5",
     temperature: 0.7,
   });
 
