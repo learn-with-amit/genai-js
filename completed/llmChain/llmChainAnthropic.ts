@@ -42,7 +42,7 @@ async function personalisedPitch(
   const llm = new claude.ChatAnthropic({
     maxTokens: 150,
     model: "claude-sonnet-5-5",
-    temperature: 0.7,
+    // temperature: 0.7, // newer Claude models no longer accept temperature, the API returns an error if it is set
   });
 
   // AWS Bedrock LLM
